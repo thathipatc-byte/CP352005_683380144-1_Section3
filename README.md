@@ -10,3 +10,10 @@
 | --- | --- |
 | W01-ASS01 | [เครือข่ายที่ฉันรู้จักในชีวิตประจำวันและเครือข่ายที่ฉันฝันถึง](ASSIGNMENTS/ASS01/W01-ASS01_683380144-1.pdf) |
 | W01-ASS02 | [รายงานโครงสร้างเครือข่าย (PDF)](ASSIGNMENTS/ASS02/W01-ASS02_683380144-1.pdf) · [ไฟล์ Packet Tracer](ASSIGNMENTS/ASS02/W01-ASS02_683380144-1.pkt) |
+
+## 2. งานปฏิบัติการ (Laboratory)
+
+| รหัสแลป | หัวข้อปฏิบัติการ | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
+| :---: | :--- | :---: | :---: | :---: |
+| **LAB01** | Lab 1: Basic Packet Tracer & Cable Types | [PDF](./LABORATORY/Lab01/Lab01_683380144-1.pdf) · [PKT](./LABORATORY/Lab01/Lab01_683380144-1.pkt) | 🟢 พร้อมส่ง | [ดูงานในโฟลเดอร์](./LABORATORY/Lab01/) |
+| **LAB02** | Lab 2: IP Addressing & Configuration | – | ⚪ Not Started | [ดูงานในโฟลเดอร์](./LABORATORY/Lab02/) |
