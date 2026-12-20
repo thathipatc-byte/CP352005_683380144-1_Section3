@@ -18,4 +18,5 @@
 | :---: | :--- | :---: | :---: | :---: |
 | **LAB01** | Lab 1: Basic Packet Tracer & Cable Types | [PDF](./LABORATORY/LAB01/Lab01_683380144-1.pdf) · [PKT](./LABORATORY/LAB01/Lab01_683380144-1.pkt) | 🟢 อัปโหลดแล้ว | [ดูงานในโฟลเดอร์](./LABORATORY/LAB01/) |
 | **LAB02** | Lab 2: Secure & Scalable VLAN Design (Router-on-a-Stick) | [PDF](LABORATORY/LAB02/Lab02.pdf) · [PKT](LABORATORY/LAB02/Lab02.pkt) | 🟢 อัปโหลดแล้ว | [ดูงานในโฟลเดอร์](LABORATORY/LAB02/) |
+| LAB03 | Lab 3 | [PDF](./LABORATORY/LAB3/Lab03-683380144-1.pdf) | 🟢 อัปโหลดแล้ว | [ดูงานในโฟลเดอร์](./LABORATORY/LAB3/) |
 
